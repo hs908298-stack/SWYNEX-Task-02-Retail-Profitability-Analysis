@@ -1,0 +1,14 @@
+Test,Expected Result,Actual Result,Status
+Original Records,525.0,525.0,PASS
+Duplicate Rows Removed,25.0,25.0,PASS
+Rows After Deduplication,500.0,500.0,PASS
+Invalid Dates,10.0,10.0,PASS
+Missing Unit Prices,8.0,8.0,PASS
+Overlapping Exclusions,1.0,1.0,PASS
+Final Valid Records,483.0,483.0,PASS
+Returned Transactions,39.0,39.0,PASS
+Non-Returned Transactions,444.0,444.0,PASS
+Sales Reconciliation,699180.0,699180.0,PASS
+Profit Reconciliation,244662.88,244662.88,PASS
+Region Reconciliation,699180.0,699180.0,PASS
+Monthly Reconciliation,699180.0,699180.0,PASS

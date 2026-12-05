@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,evidence,pass_fail
+T01,Normal input,Accepted: Net Sales=1000.00; Gross Profit=190.52,Accepted: Net Sales=1000.00; Gross Profit=190.52,"Synthetic example: quantity=4, unit_price=250, unit_cost=202.37",PASS
+T02,Missing or empty input,Excluded: missing unit_price,Excluded: missing unit_price,Synthetic example: unit_price is missing,PASS
+T03,Constraint violation,Rejected: quantity must be greater than zero,Rejected: quantity must be greater than zero,Synthetic example: negative quantity; positive quantity rule documented as a project assumption,PASS
